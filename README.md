@@ -1,4 +1,4 @@
-# Floppa
+# Wavio
 
 A music player for Tamil and Indian film music, on your phone and your computer. Your library lives on your own devices: no account server, no ads.
 
@@ -6,13 +6,13 @@ A music player for Tamil and Indian film music, on your phone and your computer.
 
 | Platform | Download | Notes |
 |---|---|---|
-| Android | [Floppa-android.apk](https://github.com/Abinash0416/floppa-releases/releases/download/downloads/Floppa-android.apk) | Android 7.0 or newer. Allow "Install unknown apps" for your browser. |
-| Mac | [Floppa-mac.dmg](https://github.com/Abinash0416/floppa-releases/releases/download/downloads/Floppa-mac.dmg) | Apple Silicon. The first time, right-click Floppa and choose Open. |
-| Windows | [Floppa-windows.exe](https://github.com/Abinash0416/floppa-releases/releases/download/downloads/Floppa-windows.exe) | Windows 10 or 11. If SmartScreen warns, choose More info, then Run anyway. |
-| Linux | [Floppa-linux.AppImage](https://github.com/Abinash0416/floppa-releases/releases/download/downloads/Floppa-linux.AppImage) · [Floppa-linux.deb](https://github.com/Abinash0416/floppa-releases/releases/download/downloads/Floppa-linux.deb) | AppImage runs on most distros: `chmod +x` it, then open it. Use the .deb on Ubuntu, Debian or Mint. |
-| iOS | [Floppa-ios.ipa](https://github.com/Abinash0416/floppa-releases/releases/download/downloads/Floppa-ios.ipa) | Unsigned. Install with AltStore or Sideloadly. |
+| Android | [Wavio-android.apk](https://github.com/Abinash0416/music_app_releases/releases/download/downloads/Wavio-android.apk) | Android 7.0 or newer. Allow "Install unknown apps" for your browser. |
+| Mac | [Wavio-mac.dmg](https://github.com/Abinash0416/music_app_releases/releases/download/downloads/Wavio-mac.dmg) | Apple Silicon. The first time, right-click Wavio and choose Open. |
+| Windows | [Wavio-windows.exe](https://github.com/Abinash0416/music_app_releases/releases/download/downloads/Wavio-windows.exe) | Windows 10 or 11. If SmartScreen warns, choose More info, then Run anyway. |
+| Linux | [Wavio-linux.AppImage](https://github.com/Abinash0416/music_app_releases/releases/download/downloads/Wavio-linux.AppImage) · [Wavio-linux.deb](https://github.com/Abinash0416/music_app_releases/releases/download/downloads/Wavio-linux.deb) | AppImage runs on most distros: `chmod +x` it, then open it. Use the .deb on Ubuntu, Debian or Mint. |
+| iOS | [Wavio-ios.ipa](https://github.com/Abinash0416/music_app_releases/releases/download/downloads/Wavio-ios.ipa) | Unsigned. Install with AltStore or Sideloadly. |
 
-These links always point to the newest build. Every version, with its changes, is on the [Releases](https://github.com/Abinash0416/floppa-releases/releases) page.
+These links always point to the newest build. Every version, with its changes, is on the [Releases](https://github.com/Abinash0416/music_app_releases/releases) page.
 
 ## Features
 
@@ -24,7 +24,7 @@ These links always point to the newest build. Every version, with its changes, i
 
 ### Your library
 - Playlists and Liked Songs, with sorting and search inside a playlist.
-- Import your playlists from a Spotify export, or from a Floppa backup.
+- Import your playlists from a Spotify export, or from a Wavio backup.
 - Export all your playlists and Liked Songs to one file.
 
 ### Offline
@@ -37,7 +37,7 @@ These links always point to the newest build. Every version, with its changes, i
 - Log in with the same user id and password on your phone and your computers.
 - Playlists and Liked Songs sync between them.
 - See what is playing on another device and control it, or move playback from one device to another.
-- Devices talk to each other directly, over the same Wi-Fi or the internet. There is no Floppa server.
+- Devices talk to each other directly, over the same Wi-Fi or the internet. There is no Wavio server.
 - Log out at any time: everything stays on the device and the app keeps working on its own.
 
 ### Private by default
@@ -47,7 +47,7 @@ These links always point to the newest build. Every version, with its changes, i
 
 ## Add another device
 
-1. Install Floppa on the device from the table above.
+1. Install Wavio on the device from the table above.
 2. Open Settings, then Account and sync, and log in with the same user id and password.
 
 ---
